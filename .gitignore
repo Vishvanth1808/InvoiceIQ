@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
+INTERVIEW_GUIDE.md
+DEMO_SCRIPT.md
+.DS_Store
