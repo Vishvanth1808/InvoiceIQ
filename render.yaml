@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: invoiceiq
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false        # paste your key in the Render dashboard (optional - the app also works offline)
