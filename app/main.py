@@ -169,7 +169,7 @@ def policy_reset():
     return db.reset_policy()
 
 
-@app.get("/api/health")
+@app.api_route("/api/health", methods=["GET", "HEAD"])
 def health():
     return dict(ok=True)
 
@@ -178,6 +178,6 @@ app.mount("/samples", StaticFiles(directory=config.SAMPLES_DIR), name="samples")
 app.mount("/static", StaticFiles(directory=config.STATIC_DIR), name="static")
 
 
-@app.get("/")
+@app.api_route("/", methods=["GET", "HEAD"])
 def index():
     return FileResponse(os.path.join(config.STATIC_DIR, "index.html"))
